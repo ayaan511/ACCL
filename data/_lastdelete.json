@@ -1,29 +1,30 @@
 {
     "type": "level",
-    "filename": "chickenhouse",
-    "position": 3,
+    "filename": "unknown_but_crackable",
+    "listKey": "open",
+    "position": 1,
     "data": {
-        "id": 151348635,
-        "name": "CHICKENHOUSE",
+        "id": 148025134,
+        "name": "unknown but crackable",
         "author": "Jezikk12",
         "creators": [
             "Jezikk12"
         ],
-        "verifier": "Jezikk12",
-        "verification": "https://medal.tv/games/geometry-dash/clips/nOltwxD7vsECwmIy0/spok?invite=cr-MSxPTE8sNTM5NzMxMTQ0LA",
+        "verifier": "",
+        "verification": "",
         "percentToQualify": 100,
         "password": "Free to Copy",
         "types": [
-            "Wave Based",
-            "Gamemode Switching",
-            "Reading Based",
-            "Nerve Control",
-            "Muscle Memory",
-            "Size Change",
-            "Gravity Based",
-            "Fast Speed"
+            "Cube Based",
+            "Ship Based",
+            "Robot Based",
+            "Timing Based",
+            "Precision Based",
+            "Awkward Timing",
+            "Jank Based",
+            "Size Change"
         ],
         "records": []
     },
-    "timestamp": "2026-11-19T14:16:07.405Z"
+    "timestamp": "2026-12-04T15:46:59.216Z"
 }
