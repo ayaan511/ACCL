@@ -1,30 +1,29 @@
 {
     "type": "level",
-    "filename": "unknown_but_crackable",
-    "listKey": "open",
+    "filename": "accl_is_dead",
+    "listKey": "accl",
     "position": 1,
     "data": {
-        "id": 148025134,
-        "name": "unknown but crackable",
-        "author": "Jezikk12",
+        "id": 153467602,
+        "name": "accl is dead",
+        "author": "Woeyplayer1",
         "creators": [
-            "Jezikk12"
+            "Woeyplayer1"
         ],
-        "verifier": "",
-        "verification": "",
+        "verifier": "Woeyplayer1",
+        "verification": "https://youtu.be/Qh2QYInpUng",
         "percentToQualify": 100,
         "password": "Free to Copy",
         "types": [
-            "Cube Based",
-            "Ship Based",
-            "Robot Based",
+            "Spider Based",
             "Timing Based",
-            "Precision Based",
-            "Awkward Timing",
-            "Jank Based",
-            "Size Change"
+            "Muscle Memory",
+            "Dual Based",
+            "Layout",
+            "Sync",
+            "Annoying"
         ],
         "records": []
     },
-    "timestamp": "2026-12-04T15:46:59.216Z"
+    "timestamp": "2026-12-04T19:05:35.636Z"
 }
