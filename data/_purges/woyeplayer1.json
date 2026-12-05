@@ -1,0 +1,40 @@
+{
+    "user": "WoyePlayer1",
+    "timestamp": "2026-12-05T15:34:58.902Z",
+    "deletedLevels": [],
+    "strippedRecords": [
+        {
+            "filename": "chicken_blade",
+            "recordIndex": 0,
+            "record": {
+                "percent": 100,
+                "user": "WoyePlayer1",
+                "link": "https://youtu.be/V_c8i__a1Rg",
+                "hz": 240,
+                "mobile": false
+            }
+        },
+        {
+            "filename": "chickenhouse",
+            "recordIndex": 1,
+            "record": {
+                "percent": 100,
+                "user": "WoyePlayer1",
+                "link": "https://youtu.be/obbk0ZCz90Q?si=9mroYa5TFDyu4rYu",
+                "hz": 240,
+                "mobile": false
+            }
+        },
+        {
+            "filename": "chickmate",
+            "recordIndex": 0,
+            "record": {
+                "percent": 100,
+                "user": "WoyePlayer1",
+                "link": "https://youtu.be/dqCC-x5aulY",
+                "hz": 240,
+                "mobile": false
+            }
+        }
+    ]
+}
