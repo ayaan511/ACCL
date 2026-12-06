@@ -1,0 +1,166 @@
+{
+    "user": "Woeyplayer1",
+    "timestamp": "2026-12-06T15:32:03.781Z",
+    "deletedLevels": [
+        {
+            "filename": "accl_is_dead",
+            "listKey": "accl",
+            "position": 1,
+            "data": {
+                "id": 153467602,
+                "name": "accl is dead",
+                "author": "Woeyplayer1",
+                "creators": [
+                    "Woeyplayer1"
+                ],
+                "verifier": "Woeyplayer1",
+                "verification": "https://youtu.be/Qh2QYInpUng",
+                "percentToQualify": 100,
+                "password": "Free to Copy",
+                "types": [
+                    "Spider Based",
+                    "Timing Based",
+                    "Muscle Memory",
+                    "Dual Based",
+                    "Layout",
+                    "Sync"
+                ],
+                "records": []
+            }
+        }
+    ],
+    "strippedRecords": [
+        {
+            "filename": "8x3",
+            "recordIndex": 3,
+            "record": {
+                "percent": 100,
+                "user": "Woeyplayer1",
+                "link": "https://youtu.be/wMk58tf-MYI",
+                "hz": 240,
+                "mobile": false
+            }
+        },
+        {
+            "filename": "8x3_is_dead",
+            "recordIndex": 2,
+            "record": {
+                "percent": 100,
+                "user": "Woeyplayer1",
+                "link": "https://youtu.be/wMk58tf-MYI",
+                "hz": 240,
+                "mobile": false
+            }
+        },
+        {
+            "filename": "CSC",
+            "recordIndex": 7,
+            "record": {
+                "percent": 100,
+                "user": "Woeyplayer1",
+                "link": "https://youtu.be/wMk58tf-MYI",
+                "hz": 240,
+                "mobile": false
+            }
+        },
+        {
+            "filename": "ayaan_chicken",
+            "recordIndex": 2,
+            "record": {
+                "percent": 100,
+                "user": "Woeyplayer1",
+                "link": "https://youtu.be/wMk58tf-MYI",
+                "hz": 240,
+                "mobile": false
+            }
+        },
+        {
+            "filename": "chickaletor",
+            "recordIndex": 5,
+            "record": {
+                "percent": 100,
+                "user": "Woeyplayer1",
+                "link": "https://youtu.be/wMk58tf-MYI",
+                "hz": 240,
+                "mobile": false
+            }
+        },
+        {
+            "filename": "chicken_blade",
+            "recordIndex": 1,
+            "record": {
+                "percent": 100,
+                "user": "Woeyplayer1",
+                "link": "https://www.youtube.com/watch?v=V_c8i__a1Rg",
+                "hz": 240,
+                "mobile": false
+            }
+        },
+        {
+            "filename": "chickenhouse",
+            "recordIndex": 1,
+            "record": {
+                "percent": 100,
+                "user": "Woeyplayer1",
+                "link": "https://youtu.be/obbk0ZCz90Q?si=QjbY2aN-Uj2LxDWN",
+                "hz": 240,
+                "mobile": false
+            }
+        },
+        {
+            "filename": "chickway",
+            "recordIndex": 4,
+            "record": {
+                "percent": 100,
+                "user": "Woeyplayer1",
+                "link": "https://youtu.be/wMk58tf-MYI",
+                "hz": 240,
+                "mobile": false
+            }
+        },
+        {
+            "filename": "heart_and_soul",
+            "recordIndex": 1,
+            "record": {
+                "percent": 100,
+                "user": "Woeyplayer1",
+                "link": "https://youtu.be/wMk58tf-MYI",
+                "hz": 240,
+                "mobile": false
+            }
+        },
+        {
+            "filename": "perfectionist",
+            "recordIndex": 1,
+            "record": {
+                "percent": 100,
+                "user": "Woeyplayer1",
+                "link": "https://youtu.be/nYSu1JjsX1I",
+                "hz": 240,
+                "mobile": false
+            }
+        },
+        {
+            "filename": "swing_carried",
+            "recordIndex": 8,
+            "record": {
+                "percent": 100,
+                "user": "Woeyplayer1",
+                "link": "https://youtu.be/wMk58tf-MYI",
+                "hz": 240,
+                "mobile": false
+            }
+        },
+        {
+            "filename": "triple_consistenty",
+            "recordIndex": 7,
+            "record": {
+                "percent": 100,
+                "user": "Woeyplayer1",
+                "link": "https://youtu.be/wMk58tf-MYI",
+                "hz": 240,
+                "mobile": false
+            }
+        }
+    ]
+}
