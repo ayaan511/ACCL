@@ -35,6 +35,13 @@
             "link": "https://www.youtube.com/watch?v=V_c8i__a1Rg",
             "hz": 240,
             "mobile": false
+        },
+        {
+            "percent": 100,
+            "user": "Masterramulan",
+            "link": "https://www.youtube.com/watch?v=bWx2SNeVHnc",
+            "hz": 240,
+            "mobile": false
         }
     ]
 }
