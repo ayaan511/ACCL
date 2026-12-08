@@ -1,29 +1,21 @@
 {
     "type": "level",
-    "filename": "accl_is_dead",
+    "filename": "nerfed",
     "listKey": "accl",
-    "position": 1,
+    "position": 15,
     "data": {
-        "id": 153467602,
-        "name": "accl is dead",
-        "author": "Woeyplayer1",
+        "id": 153667901,
+        "name": "NERFED",
+        "author": "MOBA 2.0V",
         "creators": [
-            "Woeyplayer1"
+            "MOBA 2.0V"
         ],
-        "verifier": "Woeyplayer1",
-        "verification": "https://youtu.be/Qh2QYInpUng",
+        "verifier": "MOBA 2.0V",
+        "verification": "https://www.youtube.com/watch?v=Ksp7mWYgtrQ",
         "percentToQualify": 100,
         "password": "Free to Copy",
-        "types": [
-            "Spider Based",
-            "Timing Based",
-            "Muscle Memory",
-            "Dual Based",
-            "Layout",
-            "Sync",
-            "Annoying"
-        ],
+        "types": [],
         "records": []
     },
-    "timestamp": "2026-12-04T19:05:35.636Z"
+    "timestamp": "2026-12-08T08:37:20.412Z"
 }
