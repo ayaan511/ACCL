@@ -12,5 +12,13 @@
     "types": [
         "Dual Based"
     ],
-    "records": []
+    "records": [
+        {
+            "percent": 100,
+            "user": "Woeyplayer1",
+            "link": "https://youtu.be/Wikmv_6JE8I",
+            "hz": 240,
+            "mobile": false
+        }
+    ]
 }
