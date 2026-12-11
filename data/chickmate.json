@@ -9,7 +9,15 @@
     "verification": "https://youtu.be/wnAlEBgjizM",
     "percentToQualify": 100,
     "password": "free to copy",
-    "records": [],
+    "records": [
+        {
+            "percent": 100,
+            "user": "Woeyplayer1",
+            "link": "https://youtu.be/dqCC-x5aulY",
+            "hz": 240,
+            "mobile": false
+        }
+    ],
     "types": [
         "Mini",
         "Layout",
