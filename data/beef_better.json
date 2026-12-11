@@ -9,12 +9,6 @@
     "verification": "https://youtu.be/9_XExMbFvy0",
     "percentToQualify": 100,
     "password": "Free to Copy",
-    "types": [
-        "Ball Based",
-        "Wave Based",
-        "Precision Based",
-        "Tight Spacing",
-        "Fast Speed"
-    ],
+    "types": [],
     "records": []
 }
