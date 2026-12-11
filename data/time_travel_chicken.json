@@ -58,6 +58,13 @@
             "link": "https://youtu.be/OTVjrL2W9mM",
             "hz": 320,
             "mobile": false
+        },
+        {
+            "percent": 100,
+            "user": "Woeyplayer1",
+            "link": "https://youtu.be/0EEdFWdYPJs",
+            "hz": 240,
+            "mobile": false
         }
     ]
 }
