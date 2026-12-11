@@ -10,5 +10,13 @@
     "percentToQualify": 100,
     "password": "Free to Copy",
     "types": [],
-    "records": []
+    "records": [
+        {
+            "percent": 100,
+            "user": "Woeyplayer1",
+            "link": "https://www.youtube.com/watch?v=gCIeZHhnpqI",
+            "hz": 240,
+            "mobile": false
+        }
+    ]
 }
