@@ -23,6 +23,13 @@
             "link": "https://youtu.be/VemqZYCR0Sw",
             "hz": 320,
             "mobile": false
+        },
+        {
+            "percent": 100,
+            "user": "Woeyplayer1",
+            "link": "https://www.youtube.com/watch?v=5Iwn1yU3jDQ",
+            "hz": 240,
+            "mobile": false
         }
     ]
 }
