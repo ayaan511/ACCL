@@ -13,5 +13,13 @@
         "Ship Based",
         "Straight Fly"
     ],
-    "records": []
+    "records": [
+        {
+            "percent": 100,
+            "user": "Woeyplayer1",
+            "link": "https://medal.tv/games/geometry-dash/clips/1BM0Vpq1wd9Iqs3H4Yy?invite=cr-MSxWckosNDEzMTQxMzM3",
+            "hz": 144,
+            "mobile": false
+        }
+    ]
 }
