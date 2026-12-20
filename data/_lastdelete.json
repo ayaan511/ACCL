@@ -1,13 +1,31 @@
 {
-    "type": "record",
-    "filename": "ayaan_chicken",
-    "recordIndex": 0,
-    "record": {
-        "percent": 100,
-        "user": "T00b1a5",
-        "link": "https://youtu.be/F6d2rsdMREs",
-        "hz": 320,
-        "mobile": false
+    "type": "level",
+    "filename": "beef_better",
+    "listKey": "accl",
+    "position": 2,
+    "data": {
+        "id": 153770168,
+        "name": "Beef Better",
+        "author": "Woeyplayer1",
+        "creators": [
+            "Woeyplayer1"
+        ],
+        "verifier": "Woeyplayer1",
+        "verification": "https://youtu.be/9_XExMbFvy0",
+        "percentToQualify": 100,
+        "password": "Free to Copy",
+        "types": [
+            "Hand Speed"
+        ],
+        "records": [
+            {
+                "percent": 100,
+                "user": "Finni1505",
+                "link": "https://medal.tv/games/screen-capture/clips/1BKjfAJpzshn6T9z7za?invite=cr-MSxpOEQsMzY5MjUzOTQw",
+                "hz": 240,
+                "mobile": false
+            }
+        ]
     },
-    "timestamp": "2026-12-19T21:26:51.149Z"
+    "timestamp": "2026-12-20T03:12:36.960Z"
 }
