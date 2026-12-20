@@ -1,31 +1,23 @@
 {
     "type": "level",
-    "filename": "beef_better",
+    "filename": "minus_chick",
     "listKey": "accl",
     "position": 2,
     "data": {
-        "id": 153770168,
-        "name": "Beef Better",
-        "author": "Woeyplayer1",
+        "id": 154256820,
+        "name": "MINUS CHICK",
+        "author": "Ayaan",
         "creators": [
-            "Woeyplayer1"
+            "Ayaan"
         ],
-        "verifier": "Woeyplayer1",
-        "verification": "https://youtu.be/9_XExMbFvy0",
+        "verifier": "Ayaan",
+        "verification": "uhhh no vid no hack verify trust",
         "percentToQualify": 100,
         "password": "Free to Copy",
         "types": [
-            "Hand Speed"
+            "Wave Based"
         ],
-        "records": [
-            {
-                "percent": 100,
-                "user": "Finni1505",
-                "link": "https://medal.tv/games/screen-capture/clips/1BKjfAJpzshn6T9z7za?invite=cr-MSxpOEQsMzY5MjUzOTQw",
-                "hz": 240,
-                "mobile": false
-            }
-        ]
+        "records": []
     },
-    "timestamp": "2026-12-20T03:12:36.960Z"
+    "timestamp": "2026-12-20T12:22:38.599Z"
 }
