@@ -1,32 +1,13 @@
 {
-    "type": "level",
-    "filename": "big_meat",
-    "listKey": "acil",
-    "position": 1,
-    "data": {
-        "id": 154413451,
-        "name": "BIG MEAT",
-        "author": "Coelin",
-        "creators": [
-            "Coelin"
-        ],
-        "verifier": "",
-        "verification": "",
-        "percentToQualify": 1,
-        "password": "Free to Copy",
-        "types": [
-            "Wave Based",
-            "Consistency Based",
-            "Precision Based",
-            "Spam Based",
-            "Micro Clicks",
-            "Tight Spacing",
-            "Corridor Based",
-            "Nerve Control",
-            "Mini Based",
-            "Very Fast Speed"
-        ],
-        "records": []
+    "type": "record",
+    "filename": "xe",
+    "recordIndex": 0,
+    "record": {
+        "percent": 26,
+        "user": "MOBA 2.0v",
+        "link": "lol",
+        "hz": 60,
+        "mobile": false
     },
-    "timestamp": "2026-12-23T06:38:23.340Z"
+    "timestamp": "2026-12-23T13:14:32.479Z"
 }
