@@ -1,0 +1,28 @@
+{
+    "id": 404,
+    "name": "XE",
+    "author": "MOBA",
+    "creators": [
+        "MOBA"
+    ],
+    "verifier": "",
+    "verification": "https://youtu.be/OzQTGX-jyP8",
+    "percentToQualify": 99,
+    "password": "not copyable",
+    "types": [
+        "Cube Based",
+        "Ship Based",
+        "Ball Based",
+        "Wave Based",
+        "Timing Based",
+        "Straight Fly",
+        "Micro Clicks",
+        "Mental Based",
+        "Slow Speed"
+    ],
+    "records": [],
+    "length": 42,
+    "fps": 60,
+    "tps": 60,
+    "frameRate": "60 FPS / 60 TPS"
+}
