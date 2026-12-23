@@ -1,13 +1,27 @@
 {
-    "type": "record",
-    "filename": "xe",
-    "recordIndex": 0,
-    "record": {
-        "percent": 26,
-        "user": "MOBA 2.0v",
-        "link": "lol",
-        "hz": 60,
-        "mobile": false
+    "type": "level",
+    "filename": "acil_in_a_kettle",
+    "listKey": "acil",
+    "position": 2,
+    "data": {
+        "id": 154439133,
+        "name": "ACiL In A Kettle",
+        "author": "Ayaan",
+        "creators": [
+            "Ayaan"
+        ],
+        "verifier": "",
+        "verification": "cant even open LOLL",
+        "percentToQualify": 100,
+        "password": "Free to Copy",
+        "types": [
+            "Wave Based"
+        ],
+        "records": [],
+        "length": 6,
+        "fps": 240,
+        "tps": 240,
+        "frameRate": "240 FPS / 240 TPS"
     },
-    "timestamp": "2026-12-23T13:14:32.479Z"
+    "timestamp": "2026-12-23T13:19:07.002Z"
 }
