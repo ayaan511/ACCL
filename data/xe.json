@@ -20,15 +20,7 @@
         "Mental Based",
         "Slow Speed"
     ],
-    "records": [
-        {
-            "percent": 26,
-            "user": "MOBA 2.0v",
-            "link": "lol",
-            "hz": 60,
-            "mobile": false
-        }
-    ],
+    "records": [],
     "length": 42,
     "fps": 60,
     "tps": 60,
