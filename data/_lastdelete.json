@@ -1,23 +1,32 @@
 {
     "type": "level",
-    "filename": "minus_chick",
-    "listKey": "accl",
-    "position": 2,
+    "filename": "big_meat",
+    "listKey": "acil",
+    "position": 1,
     "data": {
-        "id": 154256820,
-        "name": "MINUS CHICK",
-        "author": "Ayaan",
+        "id": 154413451,
+        "name": "BIG MEAT",
+        "author": "Coelin",
         "creators": [
-            "Ayaan"
+            "Coelin"
         ],
-        "verifier": "Ayaan",
-        "verification": "uhhh no vid no hack verify trust",
-        "percentToQualify": 100,
+        "verifier": "",
+        "verification": "",
+        "percentToQualify": 1,
         "password": "Free to Copy",
         "types": [
-            "Wave Based"
+            "Wave Based",
+            "Consistency Based",
+            "Precision Based",
+            "Spam Based",
+            "Micro Clicks",
+            "Tight Spacing",
+            "Corridor Based",
+            "Nerve Control",
+            "Mini Based",
+            "Very Fast Speed"
         ],
         "records": []
     },
-    "timestamp": "2026-12-20T12:22:38.599Z"
+    "timestamp": "2026-12-23T06:38:23.340Z"
 }
