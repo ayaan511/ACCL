@@ -12,5 +12,13 @@
     "types": [
         "Spider Based"
     ],
-    "records": []
+    "records": [
+        {
+            "percent": 100,
+            "user": "woeyplayer1",
+            "link": "https://medal.tv/games/geometry-dash/clips/1BWlQhclSwelfTn3yVG?invite=cr-MSxlYk4sNDEzMTQxMzM3",
+            "hz": 144,
+            "mobile": false
+        }
+    ]
 }
