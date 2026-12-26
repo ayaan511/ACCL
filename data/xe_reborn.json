@@ -18,5 +18,13 @@
         "Reaction Based",
         "Micro Clicks"
     ],
-    "records": []
+    "records": [
+        {
+            "percent": 26,
+            "user": "MOBA 2.0v",
+            "link": "404",
+            "hz": 60,
+            "mobile": false
+        }
+    ]
 }
