@@ -1,0 +1,51 @@
+{
+    "id": 15132259,
+    "name": "SS3 CHICKEN",
+    "author": "Masterramulan",
+    "creators": [
+        "Masterramulan"
+    ],
+    "verifier": "Masterramulan",
+    "verification": "https://www.youtube.com/watch?v=y7ToSp69nuM",
+    "percentToQualify": 100,
+    "password": "Free to Copy",
+    "types": [
+        "Cube Based",
+        "Ship Based",
+        "Wave Based",
+        "Timing Based",
+        "Memory Based",
+        "Tight Spacing",
+        "Nerve Control"
+    ],
+    "records": [
+        {
+            "percent": 100,
+            "user": "T00b1a5",
+            "link": "https://www.youtube.com/watch?v=63NPygbBpXk&list=PLU8j1HE3E1js&index=35",
+            "hz": 320,
+            "mobile": false
+        },
+        {
+            "percent": 100,
+            "user": "Jezikk12",
+            "link": "https://medal.tv/games/geometry-dash/clips/nPQIs2iOE-SD0sebM/spok?invite=cr-MSxTb1MsNTM5NzMxMTQ0LA",
+            "hz": 240,
+            "mobile": false
+        },
+        {
+            "percent": 100,
+            "user": "Woeyplayer1",
+            "link": "https://youtu.be/FOXzXGpWnYw",
+            "hz": 240,
+            "mobile": false
+        },
+        {
+            "percent": 100,
+            "user": "Jezikk12",
+            "link": "https://medal.tv/games/geometry-dash/clips/nPQIs2iOE-SD0sebM?invite=cr-MSxTb1MsNTM5NzMxMTQ0LA",
+            "hz": 240,
+            "mobile": false
+        }
+    ]
+}
