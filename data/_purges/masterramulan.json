@@ -1,10 +1,11 @@
 {
     "user": "masterramulan",
-    "timestamp": "2026-11-08T20:32:33.558Z",
+    "timestamp": "2027-01-02T02:32:04.802Z",
     "deletedLevels": [
         {
             "filename": "chick_trip",
-            "position": 4,
+            "listKey": "accl",
+            "position": 12,
             "data": {
                 "id": 151373676,
                 "name": "Chick Trip",
@@ -30,36 +31,123 @@
                         "link": "https://youtu.be/NOmZvJ9deNU",
                         "hz": 240,
                         "mobile": false
+                    },
+                    {
+                        "percent": 100,
+                        "user": "Woeyplayer1",
+                        "link": "https://youtu.be/xc0_a2MPjiI",
+                        "hz": 240,
+                        "mobile": false
+                    },
+                    {
+                        "percent": 100,
+                        "user": "finni1505",
+                        "link": "https://medal.tv/games/screen-capture/clips/1BMjwIti9T2i9NpBs2e?invite=cr-MSx2bGgsMzY5MjUzOTQw",
+                        "hz": 240,
+                        "mobile": false
+                    }
+                ]
+            }
+        },
+        {
+            "filename": "perfectionist",
+            "listKey": "accl",
+            "position": 10,
+            "data": {
+                "id": 152709043,
+                "name": "Perfectionist",
+                "author": "Masterramulan",
+                "creators": [
+                    "Masterramulan"
+                ],
+                "verifier": "Masterramulan",
+                "verification": "https://www.youtube.com/watch?v=Lq0pmhLfNMM",
+                "percentToQualify": 100,
+                "password": "Free to Copy",
+                "types": [
+                    "Ship Based",
+                    "Ball Based",
+                    "Wave Based",
+                    "Consistency Based",
+                    "Timing Based",
+                    "Memory Based",
+                    "Learny"
+                ],
+                "records": [
+                    {
+                        "percent": 100,
+                        "user": "T00b1a5",
+                        "link": "https://youtu.be/wuBH0t0JkeY",
+                        "hz": 320,
+                        "mobile": false
+                    },
+                    {
+                        "percent": 100,
+                        "user": "Woeyplayer1",
+                        "link": "https://youtu.be/nYSu1JjsX1I",
+                        "hz": 240,
+                        "mobile": false
+                    },
+                    {
+                        "percent": 100,
+                        "user": "finni1505",
+                        "link": "https://medal.tv/games/screen-capture/clips/1BMit2yDhrbUUg91Pfq?invite=cr-MSxFNEwsMzY5MjUzOTQw",
+                        "hz": 240,
+                        "mobile": false
                     }
                 ]
             }
         },
         {
             "filename": "ss3_chicken",
-            "position": 5,
+            "listKey": "accl",
+            "position": 9,
             "data": {
-                "id": 151322559,
+                "id": 15132259,
                 "name": "SS3 CHICKEN",
-                "author": "masterramulan",
+                "author": "Masterramulan",
                 "creators": [
-                    "masterramulan"
+                    "Masterramulan"
                 ],
-                "verifier": "masterramulan",
-                "verification": "https://youtu.be/y7ToSp69nuM?si=vDjDtYgsJXE3oQT0",
-                "percentToQualify": 56,
+                "verifier": "Masterramulan",
+                "verification": "https://www.youtube.com/watch?v=y7ToSp69nuM",
+                "percentToQualify": 100,
                 "password": "Free to Copy",
+                "types": [
+                    "Cube Based",
+                    "Ship Based",
+                    "Wave Based",
+                    "Timing Based",
+                    "Memory Based",
+                    "Tight Spacing",
+                    "Nerve Control"
+                ],
                 "records": [
                     {
                         "percent": 100,
                         "user": "T00b1a5",
-                        "link": "https://youtu.be/63NPygbBpXk",
+                        "link": "https://www.youtube.com/watch?v=63NPygbBpXk&list=PLU8j1HE3E1js&index=35",
                         "hz": 320,
                         "mobile": false
                     },
                     {
                         "percent": 100,
                         "user": "Jezikk12",
-                        "link": "https://medal.tv/games/geometry-dash/clips/nPQIs2iOE-SD0sebM?invite=cr-MSxzMlMsNTM5NzMxMTQ0",
+                        "link": "https://medal.tv/games/geometry-dash/clips/nPQIs2iOE-SD0sebM/spok?invite=cr-MSxTb1MsNTM5NzMxMTQ0LA",
+                        "hz": 240,
+                        "mobile": false
+                    },
+                    {
+                        "percent": 100,
+                        "user": "Woeyplayer1",
+                        "link": "https://youtu.be/FOXzXGpWnYw",
+                        "hz": 240,
+                        "mobile": false
+                    },
+                    {
+                        "percent": 100,
+                        "user": "Jezikk12",
+                        "link": "https://medal.tv/games/geometry-dash/clips/nPQIs2iOE-SD0sebM?invite=cr-MSxTb1MsNTM5NzMxMTQ0LA",
                         "hz": 240,
                         "mobile": false
                     }
@@ -80,23 +168,23 @@
             }
         },
         {
-            "filename": "Top 1 ACCL",
-            "recordIndex": 1,
-            "record": {
-                "percent": 100,
-                "user": "masterramulan",
-                "link": "a",
-                "hz": 240,
-                "mobile": false
-            }
-        },
-        {
             "filename": "chick_between_frames",
             "recordIndex": 0,
             "record": {
                 "percent": 100,
                 "user": "masterramulan",
                 "link": "https://youtu.be/91j-4vCqa7E",
+                "hz": 240,
+                "mobile": false
+            }
+        },
+        {
+            "filename": "chicken_blade",
+            "recordIndex": 2,
+            "record": {
+                "percent": 100,
+                "user": "Masterramulan",
+                "link": "https://www.youtube.com/watch?v=bWx2SNeVHnc",
                 "hz": 240,
                 "mobile": false
             }
@@ -135,17 +223,6 @@
             }
         },
         {
-            "filename": "ezgravity",
-            "recordIndex": 0,
-            "record": {
-                "percent": 100,
-                "user": "masterramulan",
-                "link": "https://youtu.be/8ChQMMPEkLo?si=sfpQm-Uu8wr8zzaS",
-                "hz": 240,
-                "mobile": false
-            }
-        },
-        {
             "filename": "hellshine",
             "recordIndex": 0,
             "record": {
@@ -158,7 +235,7 @@
         },
         {
             "filename": "swing_carried",
-            "recordIndex": 1,
+            "recordIndex": 0,
             "record": {
                 "percent": 100,
                 "user": "Masterramulan",
@@ -185,17 +262,6 @@
                 "percent": 100,
                 "user": "masterramulan",
                 "link": "https://youtu.be/4gKzShfVYtY?si=1hJvqipV1e1a-zar",
-                "hz": 240,
-                "mobile": false
-            }
-        },
-        {
-            "filename": "top_2147483648",
-            "recordIndex": 0,
-            "record": {
-                "percent": 100,
-                "user": "masterramulan",
-                "link": "https://youtu.be/VrGQTv7BrJI",
                 "hz": 240,
                 "mobile": false
             }
