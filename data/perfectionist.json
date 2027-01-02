@@ -1,0 +1,44 @@
+{
+    "id": 152709043,
+    "name": "Perfectionist",
+    "author": "Masterramulan",
+    "creators": [
+        "Masterramulan"
+    ],
+    "verifier": "Masterramulan",
+    "verification": "https://www.youtube.com/watch?v=Lq0pmhLfNMM",
+    "percentToQualify": 100,
+    "password": "Free to Copy",
+    "types": [
+        "Ship Based",
+        "Ball Based",
+        "Wave Based",
+        "Consistency Based",
+        "Timing Based",
+        "Memory Based",
+        "Learny"
+    ],
+    "records": [
+        {
+            "percent": 100,
+            "user": "T00b1a5",
+            "link": "https://youtu.be/wuBH0t0JkeY",
+            "hz": 320,
+            "mobile": false
+        },
+        {
+            "percent": 100,
+            "user": "Woeyplayer1",
+            "link": "https://youtu.be/nYSu1JjsX1I",
+            "hz": 240,
+            "mobile": false
+        },
+        {
+            "percent": 100,
+            "user": "finni1505",
+            "link": "https://medal.tv/games/screen-capture/clips/1BMit2yDhrbUUg91Pfq?invite=cr-MSxFNEwsMzY5MjUzOTQw",
+            "hz": 240,
+            "mobile": false
+        }
+    ]
+}
